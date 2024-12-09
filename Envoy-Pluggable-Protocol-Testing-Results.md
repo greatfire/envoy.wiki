@@ -4,8 +4,6 @@
 
 V2Ray WeChat
 * 2024-11-15: Success
-***
-
 * 2024-11-21: Success
 * 2024-11-28:Success
 
