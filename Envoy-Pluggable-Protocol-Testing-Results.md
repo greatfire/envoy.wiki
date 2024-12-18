@@ -9,36 +9,38 @@ App Version Tested: Demo version 0.1 https://github.com/mnbogner/apk-test-store/
 
 Test Method: Android mobile inside the GFW, virtually accessed 
 
+Testing Time: Every Thursday at 8:00 AM Beijing Time 
+
 
 **V2Ray WeChat**
 * 2024-11-15: Success
 * 2024-11-21: Success
-* 2024-11-28:Success
+* 2024-11-28: Success
 
 **Hysteria 1**
 * 2024-11-15: Success
 * 2024-11-21: Success 
-* 2024-11-28:Success
+* 2024-11-28: Success
 
 **V2Ray SRTP**
 * 2024-11-15: Success
 * 2024-11-21: Success
-* 2024-11-28:Success
+* 2024-11-28: Success
 
 **ShadowSocks**
-* 2024-11-15:Success
-* 2024-11-21:Success
-* 2024-11-28:Success
+* 2024-11-15: Success
+* 2024-11-21: Success
+* 2024-11-28: Success
 
 **HTTPS with ECH**
-* 2024-11-15:Failure
-* 2024-11-21:Failure 
-* 2024-11-28:Failure 
+* 2024-11-15: Failure
+* 2024-11-21: Failure 
+* 2024-11-28: Failure 
 
 **Direct connection**
-* 2024-11-15:Failure
-* 2024-11-21:Failure 
-* 2024-11-28:Failure 
+* 2024-11-15: Failure
+* 2024-11-21: Failure 
+* 2024-11-28: Failure 
 
 
 ***
@@ -50,7 +52,7 @@ Test Method: Android mobile inside the GFW, virtually accessed
 
 Testing Date: October 7, 2:00 AM Beijing Time
 
-Test Results: 
+**Test Results: **
 
 * Direct connection: Failed (expected) 
 * Hysteria: Success
