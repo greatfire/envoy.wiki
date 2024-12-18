@@ -52,7 +52,8 @@ Test Method: Android mobile inside the GFW, virtually accessed
 
 Testing Date: October 7, 2:00 AM Beijing Time
 
-**Test Results: **
+
+**Test Results:**
 
 * Direct connection: Failed (expected) 
 * Hysteria: Success
