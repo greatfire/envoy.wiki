@@ -1,6 +1,9 @@
 # Welcome to the Envoy Wiki!
 
+
 ### November 2024:
+App Version Tested: Demo version 0.1 https://github.com/mnbogner/apk-test-store/releases/tag/demo-0.1 
+Test Method: Android mobile inside the GFW, virtually accessed 
 
 V2Ray WeChat
 * 2024-11-15: Success
@@ -31,4 +34,18 @@ Direct connection
 * 2024-11-15:Failure
 * 2024-11-21:Failure 
 * 2024-11-28:Failure 
+
+
+### October 2024:
+App Version Tested: Demo version 0.1 https://github.com/mnbogner/apk-test-store/releases/tag/demo-0.1 
+Test Method: Android mobile inside the GFW, virtually accessed 
+Testing Date: October 7, 2:00 AM Beijing Time
+Test Results: 
+* Direct connection: Failed (expected) 
+* Hysteria: Success
+* Shadowsocks: Success
+* V2Ray-wechat: Success
+* V2Ray-srtp: Success  
+* HTTPS/Envoy: Failed
+* DoH with ECH was working, but HTTPS with ECH wasn’t working. We are currently looking into this further to understand what caused this difference
 
