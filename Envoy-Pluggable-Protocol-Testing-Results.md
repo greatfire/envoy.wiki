@@ -29,7 +29,7 @@ Testing Time: Every Thursday at 8:00 AM Beijing Time
 * 2024-12-17:Failure 
 * 2024-12-19:Failure
 
-**Direct connection **
+**Direct connection**
 * 2024-12-17:Failure
 * 2024-12-19:Failure
 
