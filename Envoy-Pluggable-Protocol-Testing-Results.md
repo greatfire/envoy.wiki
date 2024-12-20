@@ -2,6 +2,37 @@
 
 
 ***
+### December 2024:
+App Version Tested: 
+
+Test Method:[Add]
+
+Testing Time: Every Thursday at 8:00 AM Beijing Time 
+
+**V2Ray WeChat**
+* 2024-12-17:Success
+* 2024-12-19:Success
+
+**Hysteria 1**
+* 2024-12-17:Success
+* 2024-12-19:Success
+
+**V2Ray SRTP**
+* 2024-12-17:Success
+* 2024-12-19:Success
+
+**ShadowSocks**
+* 2024-12-17:Success
+* 2024-12-19:Success
+
+**HTTPS with ECH**
+* 2024-12-17:Failure 
+* 2024-12-19:Failure
+
+**Direct connection **
+* 2024-12-17:Failure
+* 2024-12-19:Failure
+
 
 ### November 2024:
 
