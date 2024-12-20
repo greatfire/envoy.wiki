@@ -5,7 +5,7 @@
 ### December 2024:
 App Version Tested: 
 
-Test Method:[Add]
+Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2024)
 
 Testing Time: Every Thursday at 8:00 AM Beijing Time 
 
