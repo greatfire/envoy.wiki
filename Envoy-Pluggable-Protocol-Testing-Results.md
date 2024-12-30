@@ -16,7 +16,7 @@ App Version Tested:
 Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2024)
 
 Testing Time: Every Thursday at 8:00 AM Beijing Time 
-_`_N.B. The HTTPS/ECH test is showing a failure, but generally it does seem to be working. We are investigating the test_`_
+
 
 **V2Ray WeChat**
 * 2024-12-17:Success
