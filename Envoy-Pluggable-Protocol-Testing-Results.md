@@ -2,36 +2,63 @@
 
 
 ***
-### December 2024:
+### January 2025:
 App Version Tested: 
 
 Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2024)
 
 Testing Time: Every Thursday at 8:00 AM Beijing Time 
 
+{_To be added_}
+### December 2024:
+App Version Tested: 
+
+Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2024)
+
+Testing Time: Every Thursday at 8:00 AM Beijing Time 
+_`_N.B. The HTTPS/ECH test is showing a failure, but generally it does seem to be working. We are investigating the test_`_
+
 **V2Ray WeChat**
 * 2024-12-17:Success
 * 2024-12-19:Success
+* 2024-12-21:Success
+* 2024-12-26:Success
+
 
 **Hysteria 1**
 * 2024-12-17:Success
 * 2024-12-19:Success
+* 2024-12-21:Success
+* 2024-12-26:Success
+
 
 **V2Ray SRTP**
 * 2024-12-17:Success
 * 2024-12-19:Success
+* 2024-12-21:Success
+* 2024-12-26:Success
+
 
 **ShadowSocks**
 * 2024-12-17:Success
 * 2024-12-19:Success
+* 2024-12-21:Success
+* 2024-12-26:Success
+
 
 **HTTPS with ECH**
 * 2024-12-17:Failure 
 * 2024-12-19:Failure
+* 2024-12-21:Failure
+* 2024-12-26:Success
+
 
 **Direct connection**
 * 2024-12-17:Failure
 * 2024-12-19:Failure
+* 2024-12-21:Failure
+* 2024-12-26:Failure
+
 
 
 ### November 2024:
