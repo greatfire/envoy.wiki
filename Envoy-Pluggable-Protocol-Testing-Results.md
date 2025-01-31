@@ -9,7 +9,43 @@ Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2
 
 Testing Time: Every Thursday at 8:00 AM Beijing Time 
 
-{_To be added_}
+## January 2025: (_There were no test results for the weeks of 6-10th Jan and 13th-17th Jan 2024._)
+**V2Ray WeChat**
+* 2025-01-02:Success
+* 2025-01-21:Success
+* 2025-01-23:Success
+* 2025-01-30:Success
+
+**Hysteria 1**
+* 2025-01-02:Success
+* 2025-01-21:Success
+* 2025-01-23:Success
+* 2025-01-30:Success
+
+**V2Ray SRTP**
+* 2025-01-02:Success
+* 2025-01-21:Success
+* 2025-01-23:Success
+* 2025-01-30:Success
+
+**ShadowSocks**
+* 2025-01-02:Success
+* 2025-01-21:Success
+* 2025-01-23:Success
+* 2025-01-30:Success
+
+**HTTPS with ECH**
+* 2025-01-02:Failure
+* 2025-01-21:Failure
+* 2025-01-23:Failure
+* 2025-01-30:Failure 
+
+**Direct connection **
+* 2025-01-02: Failure
+* 2025-01-21: Failure
+* 2025-01-23:Failure
+* 2025-01-30: Failure 
+
 ### December 2024:
 App Version Tested: 
 
