@@ -9,7 +9,9 @@ Test Method/System:https://obj3.smcdonald.org/ (Started being used in November 2
 
 Testing Time: Every Thursday at 8:00 AM Beijing Time 
 
-## January 2025: (_There were no test results for the weeks of 6-10th Jan and 13th-17th Jan 2024._)
+## January 2025: 
+(_There were no test results for the weeks of 6-10th Jan and 13th-17th Jan 2024._)
+
 **V2Ray WeChat**
 * 2025-01-02:Success
 * 2025-01-21:Success
